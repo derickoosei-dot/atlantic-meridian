@@ -87,7 +87,7 @@
   var ERR = {
     invalid: ['Unavailable', 'This interview link isn’t valid', 'Please use the exact link from your invitation email.'],
     expired: ['Expired', 'This interview link has expired', 'The deadline in your invitation has passed. If you think this is a mistake, reply to your invitation email.'],
-    complete: ['Complete', 'You’ve already completed this interview', 'Each interview link can be used once. Your answers were submitted, and Derick Osei will follow up by email.'],
+    complete: ['Complete', 'You’ve already completed this interview', 'Each interview link can be used once. Your answers were submitted, and the Managing Member will follow up by email.'],
     locked: ['Closed', 'This interview can’t be reopened', 'This link was already used to start the interview, and the interview can only be taken once. If something went wrong, reply to your invitation email and tell us what happened.'],
     session_replaced: ['Closed', 'The interview was opened somewhere else', 'This window has stopped because the same interview link was opened in another tab, window, or device. The question that was on screen here is closed. Continue only in the newest window.'],
     unsupported: ['Not supported', 'This browser can’t record your interview', 'Open the link in Chrome, Edge, or Safari (not inside the Mail, Gmail, LinkedIn, or Indeed app) on a device with a camera. You can copy the link below and paste it into your browser.'],
