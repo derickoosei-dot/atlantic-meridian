@@ -9,4 +9,4 @@ The repository root is the Pages site:
 - `capability-statement.pdf`: one-page capability statement at `/capability-statement.pdf`
 - `CNAME`: `atlanticmeridianco.com`
 
-Public contact: Atlantic Meridian LLC, Managing Member, info@atlanticmeridianco.com, 702-899-9387, Henderson, Nevada. No street address is published. The site does not claim a contract vehicle or 8(a) status. SAM.gov registration is active (renews Sep 25, 2027). Minority-owned is self-identified only. Team facts must match the public capability statement before they are published.
+Public contact: Atlantic Meridian LLC, Managing Member, info@atlanticmeridianco.com, (702) 381-2129, Henderson, Nevada. No street address is published. The site does not claim a contract vehicle or 8(a) status. SAM.gov registration is active (renews Sep 25, 2027). Minority-owned is self-identified only. Team facts must match the public capability statement before they are published.
